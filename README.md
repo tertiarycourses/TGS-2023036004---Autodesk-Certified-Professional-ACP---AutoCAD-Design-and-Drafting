@@ -2,12 +2,21 @@
 
 WSQ courseware for **TGS-2023036004**, developed by Tertiary Infotech Academy Pte Ltd.
 
-This v9.0 package is aligned to all 53 leaf objectives in Autodesk's December 2025 AutoCAD Design and Drafting Professional exam outline and the course learning outcomes. The 363-slide deck is concept-led and visual; detailed procedures, verification checks and evidence requirements are provided in the Learner Guide and individual lab folders.
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2023036004` |
+| Programme | WSQ |
+| Duration | 4 days / 32 hours |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-autodesk-certified-professional-acp-autocad-design-and-drafting.html) |
+| Funding | Up to 70% course fee funding: 50% baseline for Singapore Citizens and PRs aged 21+, up to 70% for Singapore Citizens aged 40+ (MCES) and SME-sponsored employees. Eligibility and terms apply; see the course page for current fees. |
+| Provider | Tertiary Infotech Academy Pte Ltd (UEN 201200696W) |
+
+This v9.0 package is aligned to all 53 leaf objectives in Autodesk's December 2025 AutoCAD Design and Drafting Professional exam outline and the course learning outcomes. The 364-slide deck is concept-led and visual; detailed procedures, verification checks and evidence requirements are provided in the Learner Guide and individual lab folders.
 
 ## Courseware
 
-- `courseware/Autodesk-ACP-AutoCAD-Design-and-Drafting-v9.0.pptx` — editable 363-slide trainer deck with native PowerPoint charts
-- `courseware/Autodesk-ACP-AutoCAD-Design-and-Drafting-v9.0.pdf` — matching 363-page learner slide PDF
+- `courseware/Autodesk-ACP-AutoCAD-Design-and-Drafting-v9.0.pptx` — editable 364-slide trainer deck with native PowerPoint charts
+- `courseware/Autodesk-ACP-AutoCAD-Design-and-Drafting-v9.0.pdf` — matching 364-page learner slide PDF
 - `courseware/LG-Autodesk-ACP-AutoCAD-Design-and-Drafting.docx` and `.pdf` — detailed Learner Guide
 - `courseware/LP-Autodesk-ACP-AutoCAD-Design-and-Drafting.docx` and `.pdf` — four-day Lesson Plan
 - `LG-Autodesk-ACP-AutoCAD-Design-and-Drafting.md` — accessible Learner Guide source
